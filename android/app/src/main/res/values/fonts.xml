@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="font_family_roboto_thin">Roboto-Thin</string>
+    <string name="font_family_roboto_thin_italic">Roboto-ThinItalic</string>
+    <string name="font_family_roboto_light">Roboto-Light</string>
+    <string name="font_family_roboto_light_italic">Roboto-LightItalic</string>
+    <string name="font_family_roboto_regular">Roboto-Regular</string>
+    <string name="font_family_roboto_italic">Roboto-Italic</string>
+    <string name="font_family_roboto_medium">Roboto-Medium</string>
+    <string name="font_family_roboto_medium_italic">Roboto-MediumItalic</string>
+    <string name="font_family_roboto_bold">Roboto-Bold</string>
+    <string name="font_family_roboto_bold_italic">Roboto-BoldItalic</string>
+    <string name="font_family_roboto_black">Roboto-Black</string>
+    <string name="font_family_roboto_black_italic">Roboto-BlackItalic</string>
+</resources>

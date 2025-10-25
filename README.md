@@ -1,97 +1,60 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Weather App
 
-# Getting Started
+A simple weather app that lets you track weather for different cities and see historical data.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## What it does
 
-## Step 1: Start Metro
+**View Weather**: Check current weather for any city you add
+**Save Cities**: Add cities to your list and manage them easily  
+**Weather History**: See past weather data for each city
+**Search**: Find cities quickly with the search feature
+**Swipe to Delete**: Remove cities by swiping left
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## Main Features
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+### City Management
+- Add new cities by searching
+- View all your saved cities in a list
+- Search through your cities
+- Delete cities by swiping left
 
-```sh
-# Using npm
-npm start
+### Weather Details
+- Current temperature and conditions
+- Weather description and humidity
+- Wind speed information
+- Weather icons for visual reference
 
-# OR using Yarn
-yarn start
-```
+### Historical Data
+- View weather history for each city
+- See when weather data was recorded
+- Filter history by specific cities
+- Automatic data cleanup to save space
 
-## Step 2: Build and run your app
+## How it works
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+**Adding Cities**: Tap the + button, search for a city, and add it to your list
 
-### Android
+**Viewing Weather**: Tap any city to see current weather details
 
-```sh
-# Using npm
-npm run android
+**Weather History**: Tap the history icon to see past weather data for that city
 
-# OR using Yarn
-yarn android
-```
+**Deleting Cities**: Swipe left on any city to remove it from your list
 
-### iOS
+**Search**: Use the search bar to quickly find cities in your list
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+## Setup
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+1. Install dependencies: `npm install`
+2. Get an API key from OpenWeatherMap
+3. Add your API key to `src/constants/ApiConstants.tsx`
+4. Run the app: `yarn ios` or `yarn android`
 
-```sh
-bundle install
-```
+## Tech Used
 
-Then, and every time you update your native dependencies, run:
+- React Native for the mobile app
+- TypeScript for better code quality
+- Zustand for managing app state
+- AsyncStorage for saving data locally
+- OpenWeatherMap API for weather data
+- Custom Roboto fonts for better design
 
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
